@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        input[type="file"] {
+            margin: 20px 0;
+        }
+
+        img {
+            max-width: 300px;
+            max-height: 300px;
+            display: none;
+            /* hidden until image is selected */
+            margin-top: 15px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Image Preview Before Upload</h1>
+    <p>Select an image file from your computer:</p>
+
+    <input type="file" id="imageInput" accept="image/*">
+    <br>
+    <img id="previewImage" alt="Image Preview">
+    <script src="mini2.js"></script>
+</body>
+
+</html>

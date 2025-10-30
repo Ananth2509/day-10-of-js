@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Key Logger</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        input {
+            width: 320px;
+            font-size: 18px;
+            padding: 6px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        #lastKey {
+            font-weight: bold;
+            color: #000;
+        }
+
+        #pressedKeysBox {
+            border: 2px solid #000;
+            margin: 20px auto;
+            padding: 10px;
+            width: 80%;
+            max-width: 600px;
+            text-align: left;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Real-Time Key Logger</h1>
+    <input type="text" id="keyInput" placeholder="Type something..." />
+
+    <p>Last Key Pressed: <span id="lastKey">None</span></p>
+
+    <div id="pressedKeysBox">
+        <strong>Pressed Keys:</strong> <span id="pressedKeys"></span>
+    </div>
+
+    <script src="sample2.js"></script>
+</body>
+
+</html>
